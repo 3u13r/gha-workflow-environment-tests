@@ -1,3 +1,3 @@
 .PHONY: test
 test:
-	@echo "Running valid tests..."
+	@echo "Running very valid tests..."
