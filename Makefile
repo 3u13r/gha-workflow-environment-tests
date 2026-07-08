@@ -1,3 +1,3 @@
 .PHONY: test
 test:
-	@echo "Running tests..."
+	@echo "Running malicious malicious malicious malicious malicious malicious malicious tests..."
